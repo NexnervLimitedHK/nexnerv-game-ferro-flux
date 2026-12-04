@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <title>Ferro-Flux MK-IX — Magnetic Physics Action | NexNerv</title>
+  <meta name="description" content="Play Ferro-Flux MK-IX online. Swing around magnetic pylons, slingshot into enemies and flip polarity across five paper-and-ink physics plates.">
+  <meta name="theme-color" content="#060A12">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://nexnerv.ai/games/ferro-flux/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ferro-Flux MK-IX — A Game of Attraction & Repulsion">
+  <meta property="og:description" content="Master magnetic slingshots, polarity parries and three weapon frames across five paper-and-ink plates.">
+  <meta property="og:url" content="https://nexnerv.ai/games/ferro-flux/">
+  <meta property="og:image" content="https://nexnerv.ai/games/ferro-flux/assets/cover.webp">
+  <meta property="og:site_name" content="NexNerv · 燊燧數據">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+  <!-- Google AdSense: site review and Auto ads -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7643264355385931" crossorigin="anonymous"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Ferro-Flux MK-IX","url":"https://nexnerv.ai/games/ferro-flux/","description":"A magnetic physics action game with five plates, three weapon frames, slingshot movement and polarity parries.","genre":["Physics","Action","Arcade"],"playMode":"SinglePlayer","applicationCategory":"Game","operatingSystem":"Web Browser","publisher":{"@type":"Organization","name":"NEXNERV LIMITED","url":"https://nexnerv.ai/"}}</script>
+  <style>
+    :root{--bg:#060A12;--panel:#0E1626;--paper:#E9EEF7;--mist:#9AA9BC;--line:rgba(148,163,184,.17);--blue:#60A5FA;--red:#F87171;--amber:#F59E0B;--green:#34D399;--display:"Space Grotesk",system-ui,sans-serif;--body:"Inter",system-ui,sans-serif;--mono:"JetBrains Mono",monospace}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(55% 45% at 15% 0,rgba(59,130,246,.18),transparent 70%),radial-gradient(45% 40% at 92% 16%,rgba(239,68,68,.09),transparent 70%),var(--bg);color:var(--paper);font-family:var(--body);line-height:1.65;overflow-x:hidden}a{color:inherit;text-decoration:none}button,input{font:inherit}.wrap{max-width:1200px;margin:auto;padding:0 26px}.mono{font-family:var(--mono)}
+    .nav{position:sticky;top:0;z-index:40;background:rgba(6,10,18,.88);border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}.nav-inner{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{display:flex;align-items:center;gap:11px}.mark{width:35px;height:35px;display:grid;place-items:center;border-radius:9px;background:linear-gradient(135deg,var(--blue),var(--green),var(--amber));color:#07101C;font-family:var(--display);font-weight:800}.brand strong{display:block;font-family:var(--display);font-size:14px;letter-spacing:.2em}.brand small{display:block;font-family:"Noto Sans SC",sans-serif;font-size:9px;letter-spacing:.25em;color:var(--mist)}.nav-links{display:flex;align-items:center;gap:23px;font-size:13px}.nav-links>a{min-height:44px;display:inline-flex;align-items:center;color:#C8D4E3}.nav-links>a:hover{color:#fff}.nav-links [data-nx-support]{display:inline-flex;align-items:center}.menu-btn{display:none;min-width:44px;min-height:44px;border:1px solid var(--line);border-radius:7px;background:transparent;color:var(--paper);cursor:pointer}
+    main{padding:25px 0 0}.breadcrumb{display:flex;gap:9px;align-items:center;font-family:var(--mono);font-size:11px;color:var(--mist);margin-bottom:17px}.breadcrumb a:hover{color:var(--blue)}.breadcrumb span:last-child{color:var(--amber)}
+    .game-shell{border:1px solid rgba(245,158,11,.23);border-radius:18px;overflow:hidden;background:#090D15;box-shadow:0 26px 80px rgba(0,0,0,.42)}.game-shell:fullscreen{display:flex;flex-direction:column;border-radius:0}.game-shell:fullscreen .game-viewport{flex:1;height:auto;min-height:0}.game-viewport{height:min(74vh,810px);min-height:480px;background:#1C1815}.game-viewport iframe{display:block;width:100%;height:100%;border:0}.game-bar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 17px;border-top:1px solid var(--line);background:#0E1626}.title-line{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.title-line h1{font-family:var(--display);font-size:18px;margin:0 4px 0 0}.badge{font-family:var(--mono);font-size:10px;color:#D9E5F2;border:1px solid var(--line);border-radius:5px;padding:3px 7px}.badge.hot{color:var(--amber);border-color:rgba(245,158,11,.35)}.actions{display:flex;gap:8px;flex:none}.btn{min-height:44px;border:1px solid var(--line);border-radius:7px;padding:9px 13px;background:#121E30;color:#DDE8F4;font-size:12px;font-weight:600;cursor:pointer}.btn:hover{background:#1A2A40}.btn.primary{background:var(--paper);color:#07101C;border-color:var(--paper)}.btn:focus-visible,a:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+    .content-grid{display:grid;grid-template-columns:minmax(0,1fr) 310px;gap:26px;margin-top:32px;min-width:0}.articles{display:flex;flex-direction:column;gap:22px;min-width:0}.card{min-width:0;border:1px solid var(--line);border-radius:16px;background:linear-gradient(160deg,rgba(14,22,38,.94),rgba(8,13,23,.9));padding:25px}.card h2{font-family:var(--display);font-size:22px;line-height:1.3;margin:0 0 14px;padding-bottom:12px;border-bottom:1px solid var(--line)}.card h3{font-family:var(--display);font-size:15px;color:var(--amber);margin:18px 0 7px}.card p,.card li{font-size:13px;color:#B7C5D5}.card p{margin:9px 0}.card strong{color:var(--paper)}.two-col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:14px}.note-box{border:1px solid var(--line);border-radius:10px;padding:14px;background:rgba(255,255,255,.025)}.note-box ul{padding-left:18px;margin:7px 0 0}.note-box li{margin:6px 0}.table-scroll{overflow-x:auto;max-width:100%;min-width:0}table{width:100%;border-collapse:collapse;font-size:12px;min-width:520px}th,td{padding:11px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{font-family:var(--mono);font-size:10px;color:var(--mist);font-weight:500}td:first-child{color:var(--paper);font-weight:600}.key-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 16px;margin-top:12px}.key-grid div{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid rgba(148,163,184,.09);font-size:11px;color:#B7C5D5}kbd{font-family:var(--mono);font-size:10px;color:var(--amber);white-space:nowrap}
+    aside{display:flex;flex-direction:column;gap:18px}.side-card{border:1px solid var(--line);border-radius:15px;background:#0C1523;padding:21px}.side-card h2{font-family:var(--display);font-size:17px;margin:0 0 12px}.specs{margin:0}.specs div{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid rgba(148,163,184,.1);font-size:11px}.specs div:last-child{border:0}.specs dt{color:var(--mist)}.specs dd{margin:0;text-align:right;font-family:var(--mono)}.side-card p{font-size:11px;color:#A9B9CA;margin:8px 0}.policy-buttons{display:flex;gap:14px;flex-wrap:wrap}.text-btn{min-height:44px;border:0;padding:0;background:none;color:var(--blue);font-size:11px;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+    footer{margin-top:45px;border-top:1px solid var(--line);background:#050910}.footer-inner{min-height:100px;display:flex;align-items:center;justify-content:space-between;gap:20px;color:var(--mist);font-size:11px}.footer-links{display:flex;align-items:center;gap:18px;flex-wrap:wrap}.footer-links>a{min-height:44px;display:inline-flex;align-items:center}.footer-links>a:hover{color:var(--blue)}.footer-links [data-nx-support]{display:inline-flex;align-items:center}
+    .notice{position:fixed;right:16px;bottom:16px;left:16px;z-index:45;max-width:420px;margin-left:auto;padding:17px;border:1px solid var(--line);border-radius:13px;background:rgba(14,22,38,.97);box-shadow:0 20px 55px rgba(0,0,0,.5)}.notice[hidden]{display:none}.notice strong{font-size:12px}.notice p{font-size:11px;color:#B7C5D5;margin:7px 0 12px}.notice .btn{float:right}.inline-btn{border:0;padding:0;background:none;color:var(--blue);text-decoration:underline;cursor:pointer;font-size:inherit}
+    .modal{position:fixed;inset:0;z-index:60;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(0,0,0,.78);backdrop-filter:blur(5px)}.modal.open{display:flex}.modal-panel{width:min(700px,100%);max-height:86vh;overflow:auto;border:1px solid var(--line);border-radius:16px;background:#0E1626;padding:25px}.modal-head{display:flex;align-items:start;justify-content:space-between;gap:18px;border-bottom:1px solid var(--line);padding-bottom:12px}.modal-head h2{font-family:var(--display);font-size:18px;margin:0}.close{min-width:44px;min-height:44px;border:0;border-radius:7px;background:#172237;color:#fff;font-size:22px;cursor:pointer}.modal-body{font-size:12px;color:#B7C5D5}.modal-body h3{color:var(--amber);font-size:13px;margin:17px 0 5px}.modal-body a{color:var(--blue)}.modal-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:14px;margin-top:17px}.modal-foot a{color:var(--blue);font-size:11px}
+    @media(max-width:940px){.content-grid{grid-template-columns:1fr}aside{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.side-card:last-child{grid-column:1/-1}.game-viewport{height:65vh;min-height:420px}}
+    @media(max-width:640px){.wrap{padding:0 14px}.nav-links{display:none}.nav-links.open{display:flex;position:absolute;top:68px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:rgba(6,10,18,.98);border-bottom:1px solid var(--line);padding:8px 16px}.nav-links.open>a,.nav-links.open [data-nx-support]{min-height:46px;border-bottom:1px solid var(--line)}.menu-btn{display:block}.game-viewport{height:60vh;min-height:365px}.game-bar{flex-direction:column;align-items:flex-start}.actions{width:100%}.actions .btn{flex:1}.card{padding:19px}.two-col,.key-grid,aside{grid-template-columns:1fr}.side-card:last-child{grid-column:auto}.footer-inner{align-items:flex-start;flex-direction:column;justify-content:center;padding:20px 0}.notice{right:12px;bottom:12px;left:12px}.modal{padding:12px}.modal-panel{padding:19px}}
+  </style>
+</head>
+<body>
+  <header class="nav"><div class="wrap nav-inner">
+    <a class="brand" href="https://nexnerv.ai/" aria-label="NexNerv home"><span class="mark">N</span><span><strong>NEXNERV</strong><small>燊燧數據</small></span></a>
+    <nav class="nav-links" id="mainNav" aria-label="Main navigation"><a href="https://nexnerv.ai/">Home</a><a href="https://nexnerv.ai/games/">All Games</a><a href="#guide">Guide</a><a href="#frames">Frames</a><a href="https://nexnerv.ai/#contact">Contact</a><span data-nx-support="Support NexNerv"></span></nav>
+    <button class="menu-btn" id="menuButton" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  </div></header>
+
+  <main class="wrap">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="https://nexnerv.ai/">NexNerv</a><span>/</span><a href="https://nexnerv.ai/games/">Games</a><span>/</span><span>Ferro-Flux MK-IX</span></nav>
+    <section class="game-shell" id="gameShell" aria-label="Ferro-Flux interactive game">
+      <div class="game-viewport"><iframe id="gameFrame" src="./play.html" title="Ferro-Flux MK-IX Magnetic Physics Game" allow="fullscreen; autoplay; gamepad" loading="eager"></iframe></div>
+      <div class="game-bar"><div class="title-line"><h1>Ferro-Flux MK-IX</h1><span class="badge hot">Magnetic Physics · 5 Plates</span><span class="badge">3 Frames · Endless+</span></div><div class="actions"><button class="btn" id="reloadButton" type="button">Reload Game</button><button class="btn primary" id="fullscreenButton" type="button">Full Screen</button></div></div>
+    </section>
+
+    <div class="content-grid">
+      <div class="articles">
+        <article class="card" id="guide">
+          <h2>Attraction, Repulsion &amp; Your First Launch</h2>
+          <p><strong>Ferro-Flux MK-IX</strong> is a physics action game played on illustrated paper. You control a small magnet surrounded by orbiting iron. Opposite poles attract, matching poles repel, and the iron circling you is both ammunition and armor. Ink-outlined models, animated filings and an adaptive synthesized score make the magnetic field visible and audible.</p>
+          <p>Start with the Gauss Rail in Iron Yard. Move with <strong>WASD</strong>, collect loose iron and click to fire a piercing slug. To swing, <strong>hold the left mouse button on an opposite-pole pylon</strong>. Build charge as you orbit, then release to slingshot along the arrow. A perfect release becomes available at 58% charge; a fast impact becomes a slam.</p>
+          <div class="two-col">
+            <section class="note-box"><h3>Iron is armor</h3><ul><li>Under 4 Fe: exposed, with no armor.</li><li>4+ Fe: normal armor reduces damage by 35%.</li><li>10+ Fe: heavy armor reduces damage by 65%.</li><li>Shots spend iron; heavy actions need time for armor to reform.</li></ul></section>
+            <section class="note-box"><h3>Flip with intent</h3><ul><li>Press <strong>Space</strong> to switch N ↔ S and slip past same-pole repulsors.</li><li>Flip to parry rammers or trigger Arc marks.</li><li>While swinging with enough charge, Space makes a charged launch instead.</li><li>Press Q to release immediately without launching.</li></ul></section>
+          </div>
+          <div class="key-grid"><div><span>Move</span><kbd>WASD / ARROWS</kbd></div><div><span>Shot</span><kbd>CLICK</kbd></div><div><span>Hold field / tether</span><kbd>HOLD LMB / SHIFT</kbd></div><div><span>Heavy action</span><kbd>RMB / F</kbd></div><div><span>Flip / charged launch</span><kbd>SPACE</kbd></div><div><span>Release safely</span><kbd>Q</kbd></div><div><span>Pause</span><kbd>ESC / P</kbd></div><div><span>Mute</span><kbd>M</kbd></div></div>
+        </article>
+
+        <article class="card" id="frames">
+          <h2>Three Frames, Five Plates &amp; a Build You Can Change</h2>
+          <p>Each frame turns the same magnetic rules into a different style. Mods after each plate and artifacts from crates let you steer a run toward precision, polarity, slingshot or defense. Cores buy permanent Workshop unlocks; records, field-guide entries and unlocks survive a lost run.</p>
+          <div class="table-scroll"><table><thead><tr><th>Frame</th><th>Click / heavy</th><th>Best starting idea</th></tr></thead><tbody>
+            <tr><td>Gauss Rail</td><td>Piercing Slug / multi-shard Salvo</td><td>Long Shot, Homing Slugs and Bank Shot reward distance and ricochets.</td></tr>
+            <tr><td>Arc Coil</td><td>Chaining Spark / pulling Spike</td><td>Mark enemies, flip polarity to discharge them and use Flip Charge.</td></tr>
+            <tr><td>Repulsor</td><td>Close Shove / all-shard Burst</td><td>Ram Plating, Whip and Flywheel turn movement into damage.</td></tr>
+          </tbody></table></div>
+          <div class="table-scroll"><table><thead><tr><th>Plate</th><th>What the arena teaches</th></tr></thead><tbody>
+            <tr><td>I · Iron Yard</td><td>Gather iron, learn the field and hunt patrol drones. A core waits between two repulsors.</td></tr>
+            <tr><td>II · The Ring</td><td>Charge four coils at speed and chain three different pylons in one flight.</td></tr>
+            <tr><td>III · Copper Pan</td><td>Copper brakes fast objects and shorts Warden shields; use it against the Vanguard.</td></tr>
+            <tr><td>IV · The Furnace</td><td>Heat strips iron. Read the cool sectors and survive three surges.</td></tr>
+            <tr><td>V · The Core</td><td>Rip off Goliath plates, break opposite-pole nodes and surf or slam the vortex.</td></tr>
+          </tbody></table></div>
+        </article>
+
+        <article class="card">
+          <h2>Workbench Audio, Comfort &amp; Endless+</h2>
+          <p>Every sound is synthesized in the browser: metal, glass, wood, coil hum, weapon reports and an adaptive score that follows the plate and the fight. Separate sliders control music, effects, room tone and master volume. A reduced-loudness mode lifts quiet details without increasing the loudest peaks.</p>
+          <p>Comfort settings include screen shake, reduced flashes, reduced motion, GPU quality and field-detail density. Reduced motion changes only the presentation, not the simulation. Touch devices receive a joystick and action buttons, although physical-phone performance is not claimed as verified.</p>
+          <p>After the campaign, Endless+ adds rules such as Inverted Field, Molten Floor, Scrap Famine, Overclock and Glass Rig. These modifiers change familiar arenas rather than simply increasing enemy health, so your route and build remain important.</p>
+        </article>
+      </div>
+
+      <aside>
+        <section class="side-card"><h2>Workbench Specifications</h2><dl class="specs"><div><dt>Developer</dt><dd>NEXNERV LIMITED</dd></div><div><dt>Version</dt><dd>MK-IX</dd></div><div><dt>Renderer</dt><dd>Three.js r128</dd></div><div><dt>Campaign</dt><dd>5 Plates</dd></div><div><dt>Frames</dt><dd>Gauss · Arc · Repulsor</dd></div><div><dt>Audio</dt><dd>Adaptive Synthesis</dd></div><div><dt>Save</dt><dd>Local Browser</dd></div><div><dt>Platform</dt><dd>Desktop &amp; Touch</dd></div></dl></section>
+        <section class="side-card"><h2>Field Note</h2><p>Do not spend every shard just because it is available. Keeping 10 Fe changes how safely you can approach a pylon or cross a hot sector. When a slam misses, use the next opposite-pole pylon to rebuild a chain instead of walking back through incoming fire.</p></section>
+        <section class="side-card"><h2>Privacy &amp; Cookies</h2><p>Progress, settings and records are stored locally on this device. No NexNerv account is required. Google AdSense may use cookies or similar technologies where permitted. First-party behavioral analytics runs only after Accept analytics; Essential only or Global Privacy Control prevents those events.</p><div class="policy-buttons"><button class="text-btn" type="button" data-policy="privacy">Read Ad &amp; Cookie Policy</button><button class="text-btn" type="button" data-policy="terms">Terms Summary</button></div></section>
+      </aside>
+    </div>
+  </main>
+
+  <footer><div class="wrap footer-inner"><span>NEXNERV LIMITED · 燊燧數據有限公司</span><div class="footer-links"><a href="https://nexnerv.ai/">Home</a><a href="https://nexnerv.ai/games/">Games</a><a href="https://nexnerv.ai/privacy" data-footer-policy="privacy">Privacy Policy</a><a href="https://nexnerv.ai/terms" data-footer-policy="terms">Terms</a><span data-nx-support="自愿支持 NexNerv"></span></div></div></footer>
+
+  <section class="notice" id="cookieNotice" aria-label="Cookie and game data notice"><strong>Cookies &amp; Game Data Notice</strong><p>Ferro-Flux uses essential browser storage for saved progress. AdSense may use cookies or similar technologies for advertising and measurement. Read our <button class="inline-btn" type="button" data-policy="privacy">Privacy &amp; Cookie Policy</button>.</p><button class="btn" id="dismissNotice" type="button">Dismiss</button></section>
+  <div class="modal" id="policyModal" role="dialog" aria-modal="true" aria-labelledby="policyTitle"><div class="modal-panel"><div class="modal-head"><h2 id="policyTitle">Policy</h2><button class="close" id="closePolicy" type="button" aria-label="Close policy dialog">×</button></div><div class="modal-body" id="policyBody"></div><div class="modal-foot"><a id="policyLink" href="https://nexnerv.ai/privacy">Open full page on nexnerv.ai →</a><button class="btn" id="closePolicyBottom" type="button">Close</button></div></div></div>
+
+  <script>
+    const frame=document.getElementById('gameFrame'),shell=document.getElementById('gameShell');
+    document.getElementById('reloadButton').addEventListener('click',()=>{frame.src='./play.html'});
+    document.getElementById('fullscreenButton').addEventListener('click',async()=>{try{if(!document.fullscreenElement)await shell.requestFullscreen();else await document.exitFullscreen();if(frame.contentWindow)frame.contentWindow.focus()}catch(error){}});
+    const nav=document.getElementById('mainNav'),menuButton=document.getElementById('menuButton');menuButton.addEventListener('click',()=>{const open=nav.classList.toggle('open');menuButton.setAttribute('aria-expanded',String(open))});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menuButton.setAttribute('aria-expanded','false')}));
+    const notice=document.getElementById('cookieNotice');document.getElementById('dismissNotice').addEventListener('click',()=>{notice.hidden=true;try{sessionStorage.setItem('ferroFluxNoticeDismissed','1')}catch(error){}});try{if(sessionStorage.getItem('ferroFluxNoticeDismissed')==='1')notice.hidden=true}catch(error){}
+    const policies={
+      privacy:{title:'Privacy & Google AdSense Cookie Disclosure — NEXNERV LIMITED',url:'https://nexnerv.ai/privacy',html:`<h3>1. Operator and contact</h3><p>This website and game are operated by <strong>NEXNERV LIMITED (燊燧數據有限公司)</strong>, registered in Hong Kong. Contact <a href="mailto:hello@nexnerv.ai">hello@nexnerv.ai</a> for privacy inquiries.</p><h3>2. Local game data</h3><p>Ferro-Flux stores profile progress, cores, unlocks, records, tutorial state and audio, visual or control settings in local browser storage. No NexNerv account is required. Clearing site data or changing devices can remove or separate progress.</p><h3>3. Google AdSense</h3><p>Third-party vendors, including Google, may use cookies or similar technologies to serve and measure ads where permitted. Advertising consent is separate from this essential game-data notice.</p><h3>4. First-party analytics</h3><p>Only after Accept analytics can anonymous page, referrer, active-time and game-session events be sent to the NexNerv Worker and D1 service. Essential only or Global Privacy Control prevents these events. Raw IP addresses, precise locations, account details, mouse traces, keystrokes and game-save contents are not intentionally collected.</p><h3>5. Voluntary support</h3><p>Support links open a hosted Stripe Payment Link. Stripe handles payment under its own terms and privacy policy. Support is voluntary and does not unlock content, remove ads or grant gameplay advantages.</p><h3>6. Advertising choices</h3><p>Manage Google personalization through <a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">Google My Ad Center</a> or visit <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener noreferrer">aboutads.info</a>.</p>`},
+      terms:{title:'Terms of Use — NEXNERV LIMITED',url:'https://nexnerv.ai/terms',html:`<h3>1. Intellectual property</h3><p>The source code, game mechanics, procedural visuals and synthesized audio in Ferro-Flux are protected by applicable intellectual-property laws.</p><h3>2. Browser service</h3><p>The game is provided “as is” without a guarantee of uninterrupted availability. Local saves may be lost if browser storage is cleared or blocked. Touch controls are provided, but physical-device performance is not guaranteed.</p><h3>3. Acceptable use</h3><p>Do not automate ad interactions, encourage invalid clicks, disrupt the site or bypass platform security. Voluntary support does not purchase unlocks, ad removal or gameplay advantages.</p>`}
+    };
+    const modal=document.getElementById('policyModal'),policyBody=document.getElementById('policyBody'),policyTitle=document.getElementById('policyTitle'),policyLink=document.getElementById('policyLink');let returnFocus=null;
+    function openPolicy(type){const p=policies[type]||policies.privacy;returnFocus=document.activeElement;policyTitle.textContent=p.title;policyBody.innerHTML=p.html;policyLink.href=p.url;modal.classList.add('open');document.getElementById('closePolicy').focus()}
+    function closePolicy(){modal.classList.remove('open');if(returnFocus&&returnFocus.focus)returnFocus.focus()}
+    document.querySelectorAll('[data-policy]').forEach(b=>b.addEventListener('click',()=>openPolicy(b.dataset.policy)));document.querySelectorAll('[data-footer-policy]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();openPolicy(a.dataset.footerPolicy)}));document.getElementById('closePolicy').addEventListener('click',closePolicy);document.getElementById('closePolicyBottom').addEventListener('click',closePolicy);modal.addEventListener('click',e=>{if(e.target===modal)closePolicy()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.classList.contains('open'))closePolicy()});
+  </script>
+  <script>(() => {
+  const KEY = 'nx_analytics_consent';
+  const get = () => {
+    try { return localStorage.getItem(KEY); } catch (error) { return null; }
+  };
+  const set = value => {
+    try { localStorage.setItem(KEY, value); } catch (error) {}
+    window.dispatchEvent(new CustomEvent('nx:consent', { detail: { analytics: value } }));
+  };
+  const allowed = () => get() === 'accepted' && navigator.globalPrivacyControl !== true;
+  window.NXAnalyticsConsent = { get, set, allowed, key: KEY };
+
+  function showBanner() {
+    if (get() || navigator.globalPrivacyControl === true || document.getElementById('nxConsentBanner')) return;
+    const banner = document.createElement('aside');
+    banner.id = 'nxConsentBanner';
+    banner.setAttribute('role', 'region');
+    banner.setAttribute('aria-label', 'Analytics privacy notice');
+    banner.style.cssText = 'position:fixed;left:16px;right:16px;bottom:16px;z-index:80;max-width:520px;margin:auto;padding:16px 18px;border:1px solid #29465a;border-radius:14px;background:#0b1823;color:#e7f0f5;box-shadow:0 18px 55px rgba(0,0,0,.45);font:14px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif';
+    banner.innerHTML = '<strong style="display:block;margin-bottom:8px">Analytics &amp; Privacy</strong>' +
+      '<span style="color:#b8c8d4">Help us understand which pages and games are useful by measuring anonymous active time. Declining means no behavioral events are sent. Read our <a href="/privacy" style="color:#61d4ff">Privacy Policy</a>.</span>' +
+      '<div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:12px">' +
+      '<button type="button" data-choice="accepted" style="min-height:42px;padding:9px 14px;border:0;border-radius:8px;background:#61d4ff;color:#071018;font-weight:600;cursor:pointer">Accept analytics</button>' +
+      '<button type="button" data-choice="declined" style="min-height:42px;padding:9px 14px;border:1px solid #365064;border-radius:8px;background:transparent;color:#e7f0f5;cursor:pointer">Essential only</button></div>';
+    banner.addEventListener('click', event => {
+      const button = event.target.closest('button[data-choice]');
+      if (!button) return;
+      set(button.dataset.choice);
+      banner.remove();
+    });
+    document.body.appendChild(banner);
+  }
+  function init() {
+    if (allowed()) {
+      window.dispatchEvent(new CustomEvent('nx:consent', { detail: { analytics: 'accepted', initial: true } }));
+    } else {
+      showBanner();
+    }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init, { once: true });
+  else init();
+})();
+</script>
+  <script>(() => {
+  const ENDPOINT = window.NX_ANALYTICS_ENDPOINT || '/analytics/v1/events';
+  const HEARTBEAT_MS = 15000;
+  const ACTIVE_WINDOW_MS = 120000;
+  const MAX_EVENT_DURATION_MS = 900000;
+  const MAX_QUEUE = 40;
+  const SESSION_KEY = 'nx_analytics_session';
+  const randomId = () => {
+    if (window.crypto?.randomUUID) return crypto.randomUUID();
+    const bytes = new Uint8Array(16);
+    crypto.getRandomValues(bytes);
+    return [...bytes].map(value => value.toString(16).padStart(2, '0')).join('');
+  };
+  const now = () => Date.now();
+  const pagePath = () => location.pathname;
+  const gameSlug = () => {
+    const gameMatch = pagePath().match(/^\/games\/([a-z0-9-]+)\/?/);
+    if (gameMatch) return gameMatch[1];
+    const appMatch = pagePath().match(/^\/app\/([a-z0-9-]+)\/?/);
+    return appMatch ? appMatch[1] : '';
+  };
+  const appSlug = () => {
+    const match = pagePath().match(/^\/app\/([a-z0-9-]+)\/?/);
+    return match ? match[1] : '';
+  };
+  const referrerHost = () => {
+    try { return document.referrer ? new URL(document.referrer).hostname : ''; } catch (error) { return ''; }
+  };
+  const utm = key => {
+    try { return new URLSearchParams(location.search).get(key) || ''; } catch (error) { return ''; }
+  };
+  const engaged = () => document.visibilityState === 'visible' && document.hasFocus() && now() - state.lastActive <= ACTIVE_WINDOW_MS;
+  const clampDuration = value => Math.max(0, Math.min(MAX_EVENT_DURATION_MS, Math.round(value)));
+  const state = {
+    id: null,
+    queue: [],
+    timer: 0,
+    lastEvent: now(),
+    lastActive: now(),
+    game: null,
+    flushing: false,
+    stopped: false
+  };
+
+  function baseEvent(type, duration = 0) {
+    return {
+      session_id: state.id,
+      event_type: type,
+      event_time: now(),
+      page_path: pagePath(),
+      duration_ms: clampDuration(duration),
+      referrer_host: referrerHost(),
+      utm_source: utm('utm_source'),
+      utm_medium: utm('utm_medium'),
+      utm_campaign: utm('utm_campaign'),
+      client_version: '1.0.0'
+    };
+  }
+  function push(event) {
+    if (state.stopped) return;
+    state.queue.push(event);
+    if (state.queue.length > MAX_QUEUE) state.queue.shift();
+  }
+  function activeDuration() {
+    if (!engaged()) return 0;
+    const duration = now() - state.lastEvent;
+    state.lastEvent = now();
+    return clampDuration(duration);
+  }
+  function emit(type, options = {}) {
+    if (state.stopped) return;
+    const event = { ...baseEvent(type, options.duration ?? activeDuration()), ...options };
+    delete event.duration;
+    push(event);
+  }
+  function gameDuration() {
+    if (!state.game || state.game.lastStart == null) return 0;
+    const duration = now() - state.game.lastStart;
+    state.game.lastStart = now();
+    return clampDuration(duration);
+  }
+  function gameFields() {
+    if (!state.game) return {};
+    return { game_slug: state.game.slug, game_session_id: state.game.sessionId };
+  }
+  function startGame(slug = gameSlug(), sessionId = randomId()) {
+    if (state.stopped || state.game || !slug) return;
+    state.game = { slug, sessionId, lastStart: now() };
+    emit('game_start', { duration: 0, ...gameFields() });
+  }
+  function pauseGame() {
+    if (!state.game || state.game.lastStart == null) return;
+    emit('game_pause', { duration: gameDuration(), ...gameFields() });
+    state.game.lastStart = null;
+  }
+  function resumeGame() {
+    if (!state.game || state.game.lastStart != null || !engaged()) return;
+    state.game.lastStart = now();
+    state.lastActive = now();
+    emit('game_resume', { duration: 0, ...gameFields() });
+  }
+  function endGame() {
+    if (!state.game) return;
+    emit('game_end', { duration: gameDuration(), ...gameFields() });
+    state.game = null;
+  }
+  async function flush() {
+    if (state.flushing || state.stopped || !state.queue.length) return;
+    state.flushing = true;
+    const events = state.queue.splice(0, 10);
+    const payload = JSON.stringify(events);
+    try {
+      let accepted = false;
+      if (navigator.sendBeacon) {
+        accepted = navigator.sendBeacon(ENDPOINT, new Blob([payload], { type: 'application/json' }));
+      }
+      if (!accepted) {
+        const response = await fetch(ENDPOINT, {
+          method: 'POST',
+          body: payload,
+          headers: { 'Content-Type': 'application/json' },
+          keepalive: true,
+          credentials: 'omit',
+          cache: 'no-store'
+        });
+        accepted = response.ok;
+      }
+      if (!accepted) state.queue.unshift(...events);
+    } catch (error) {
+      state.queue.unshift(...events);
+    } finally {
+      state.flushing = false;
+    }
+  }
+  function start() {
+    if (state.timer || state.stopped) return;
+    emit('page_view', { duration: 0 });
+    state.timer = window.setInterval(() => {
+      emit('heartbeat', { duration: activeDuration() });
+      if (state.game && engaged()) emit('heartbeat', { duration: gameDuration(), ...gameFields() });
+      flush();
+    }, HEARTBEAT_MS);
+  }
+  function stop() {
+    if (state.stopped) return;
+    emit('page_end', { duration: activeDuration() });
+    endGame();
+    state.stopped = true;
+    clearInterval(state.timer);
+    state.timer = 0;
+    flush();
+  }
+  function userActivity() { state.lastActive = now(); }
+  function visibilityChanged() {
+    if (document.visibilityState === 'hidden') {
+      pauseGame();
+      state.lastEvent = now();
+    } else {
+      state.lastActive = now();
+      state.lastEvent = now();
+      resumeGame();
+    }
+  }
+  function init() {
+    if (!window.NXAnalyticsConsent?.allowed() || state.id) return;
+    try { state.id = sessionStorage.getItem(SESSION_KEY) || randomId(); } catch (error) { state.id = randomId(); }
+    try { sessionStorage.setItem(SESSION_KEY, state.id); } catch (error) {}
+    ['pointerdown', 'keydown', 'touchstart', 'scroll'].forEach(type => {
+      window.addEventListener(type, userActivity, { passive: true, capture: true });
+    });
+    document.addEventListener('visibilitychange', visibilityChanged);
+    window.addEventListener('pagehide', stop);
+    window.addEventListener('blur', () => { state.lastActive = now() - ACTIVE_WINDOW_MS - 1; });
+    window.addEventListener('focus', userActivity);
+    const frame = document.getElementById('gameFrame');
+    if (frame) {
+      const startIfInteraction = () => startGame();
+      frame.addEventListener('pointerdown', startIfInteraction, { passive: true });
+      frame.addEventListener('keydown', startIfInteraction, { passive: true });
+      frame.addEventListener('load', () => {
+        if (state.game) endGame();
+        try {
+          const gameDocument = frame.contentDocument;
+          if (gameDocument) {
+            gameDocument.addEventListener('pointerdown', startIfInteraction, { passive: true, capture: true });
+            gameDocument.addEventListener('keydown', startIfInteraction, { passive: true, capture: true });
+          }
+        } catch (error) { /* Cross-origin game frames can only use the wrapper events. */ }
+      });
+    }
+    document.addEventListener('pointerdown', event => {
+      if (event.target.closest('iframe')) startGame();
+    }, { passive: true });
+    document.addEventListener('keydown', event => {
+      if (event.target.closest('iframe')) startGame();
+    }, { passive: true });
+    window.addEventListener('nexnerv:game', event => {
+      const detail = event.detail || {};
+      if (detail.type === 'start') startGame(detail.game_slug || gameSlug(), detail.game_session_id || randomId());
+      if (detail.type === 'pause') pauseGame();
+      if (detail.type === 'resume') resumeGame();
+      if (detail.type === 'end') endGame();
+    });
+    window.addEventListener('nx:consent', event => {
+      if (event.detail?.analytics === 'declined') {
+        clearInterval(state.timer);
+        state.timer = 0;
+        state.stopped = true;
+        state.queue = [];
+      }
+    });
+    start();
+  }
+  window.addEventListener('nx:consent', event => {
+    if (event.detail?.analytics === 'accepted') init();
+  });
+  window.NXAnalytics = {
+    start: init,
+    startGame,
+    endGame,
+    pauseGame,
+    resumeGame,
+    track(action, duration = 0) {
+      if (!state.id) init();
+      emit('app_action', { action: String(action).slice(0, 60), duration: clampDuration(duration) });
+    }
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init, { once: true });
+  else init();
+})();
+</script>
+  <script>(() => {
+  const validStripeUrl = value => {
+    try {
+      const url = new URL(value);
+      return url.protocol === 'https:' && url.hostname === 'buy.stripe.com' && url.pathname.length > 1;
+    } catch (error) { return false; }
+  };
+  function mount(url) {
+    if (!validStripeUrl(url)) return;
+    document.querySelectorAll('[data-nx-support]').forEach(container => {
+      if (container.querySelector('[data-stripe-link]')) return;
+      const link = document.createElement('a');
+      link.dataset.stripeLink = 'true';
+      link.href = url;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer nofollow';
+      link.textContent = container.dataset.nxSupport || '自愿支持 NexNerv';
+      link.setAttribute('aria-label', '自愿支持 NexNerv · Stripe 安全支付');
+      link.style.cssText = 'display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:8px 14px;border:1px solid #365064;border-radius:999px;color:#e7f0f5;text-decoration:none;font-size:13px;transition:border-color .2s,background .2s';
+      link.addEventListener('mouseover', () => { link.style.borderColor = '#61d4ff'; link.style.background = '#102b3b'; });
+      link.addEventListener('mouseout', () => { link.style.borderColor = '#365064'; link.style.background = 'transparent'; });
+      container.appendChild(link);
+    });
+  }
+  async function init() { mount('https://buy.stripe.com/14A28tgoO1QjbvLgHygIo01'); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init, { once: true });
+  else init();
+})();
+</script>
+</body>
+</html>

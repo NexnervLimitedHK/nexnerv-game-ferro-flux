@@ -1,0 +1,19 @@
+{
+  "slug": "ferro-flux",
+  "worker": "ferro-flux",
+  "package": "Ferro-Flux-Cloudflare部署包.zip",
+  "title": "Ferro-Flux MK-IX",
+  "type": "3D Physics · Magnetic Action",
+  "description": "Swing around opposite-pole pylons, slingshot into slams and flip polarity to parry. Master five paper-and-ink plates, three weapon frames and an adaptive synthesized score.",
+  "facts": [
+    "5 Plates",
+    "3 Weapon Frames",
+    "Endless+"
+  ],
+  "cta": "Play Ferro-Flux",
+  "thumbnailAlt": "Ferro-Flux MK-IX magnetic physics gameplay on graph paper",
+  "order": 140,
+  "published": true,
+  "legacyPaths": [],
+  "replaces": []
+}
